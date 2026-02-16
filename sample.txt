@@ -1,0 +1,14 @@
+//     ofstream fout;
+//     fout.open("sample.txt");
+//    fout<<"data structure and algorith\n";
+//    fout<<"mefa\n";
+//    fout<<"Mathmatical \n";
+//    fout<<"software engineering\n";
+//     fout.close();
+
+//     ifstream fin;
+//     fin.open("sample.txt");
+//     string line;
+//     while(getline(fin,line)){
+//         cout<<line<<endl;;
+//     }
